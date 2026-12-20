@@ -53,49 +53,85 @@ Currently at **[Demandbase](https://www.demandbase.com/)**, building agentic GTM
 
 ---
 
-## Polyglot Stack
+## Skills
 
-Languages I ship in across roles — backend, data, AI, and product surfaces:
+All skills from my LinkedIn / professional profile — polyglot across backend, data, AI, and cloud.
 
+### Languages
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell"/>
 </p>
 
-**Frameworks & runtime**
+### AI & Agentic Systems
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-10A37F?style=flat-square" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/LLM_Applications-412991?style=flat-square" alt="LLM Applications"/>
+  <img src="https://img.shields.io/badge/Evals-111827?style=flat-square" alt="Evals"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Context_Orchestration-0A66C2?style=flat-square" alt="Context Orchestration"/>
+  <img src="https://img.shields.io/badge/Agent_Orchestration-058563?style=flat-square" alt="Agent Orchestration"/>
+</p>
 
+### Backend & Frameworks
 <p>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC"/>
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"/>
+  <img src="https://img.shields.io/badge/iBATIS-CC2927?style=flat-square" alt="iBATIS"/>
+  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/Web_Services-0A66C2?style=flat-square" alt="Web Services"/>
-  <img src="https://img.shields.io/badge/Microservices-Design_Patterns-111827?style=flat-square" alt="Microservices"/>
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL"/>
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket"/>
+  <img src="https://img.shields.io/badge/Microservices-111827?style=flat-square" alt="Microservices"/>
+  <img src="https://img.shields.io/badge/Design_Patterns-1F6FEB?style=flat-square" alt="Design Patterns"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
 </p>
 
-**Data, messaging & search**
-
+### Data, Messaging & Search
 <p>
   <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/Apache_Pulsar-188FFF?style=flat-square&logo=apache&logoColor=white" alt="Pulsar"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/MonetDB-FF6F00?style=flat-square" alt="MonetDB"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Caching-DC382D?style=flat-square" alt="Caching"/>
   <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch"/>
-  <img src="https://img.shields.io/badge/Redis_/_Caching-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/OLAP-Analytics-FF6F00?style=flat-square" alt="OLAP"/>
-  <img src="https://img.shields.io/badge/Sisense_/_BI-FFCB00?style=flat-square" alt="BI"/>
+  <img src="https://img.shields.io/badge/Elastic_Cubes-005571?style=flat-square" alt="Elastic Cubes"/>
+  <img src="https://img.shields.io/badge/OLAP-FF6F00?style=flat-square" alt="OLAP"/>
+  <img src="https://img.shields.io/badge/ETL-4B5563?style=flat-square" alt="ETL"/>
+  <img src="https://img.shields.io/badge/Schema_Design-0EA5E9?style=flat-square" alt="Schema Design"/>
+  <img src="https://img.shields.io/badge/Sisense_BI-FFCB00?style=flat-square" alt="Sisense"/>
+  <img src="https://img.shields.io/badge/Advanced_Analytics-7C3AED?style=flat-square" alt="Advanced Analytics"/>
+  <img src="https://img.shields.io/badge/Semantic_Layer-1F6FEB?style=flat-square" alt="Semantic Layer"/>
 </p>
 
-**AI & cloud**
-
+### Cloud & Platforms
 <p>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" alt="GenAI"/>
-  <img src="https://img.shields.io/badge/LLM_Apps_%26_Evals-10A37F?style=flat-square" alt="Evals"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
   <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP"/>
+  <img src="https://img.shields.io/badge/SaaS-0A66C2?style=flat-square" alt="SaaS"/>
+  <img src="https://img.shields.io/badge/Distributed_Systems-111827?style=flat-square" alt="Distributed Systems"/>
+</p>
+
+### Engineering Fundamentals
+<p>
+  <img src="https://img.shields.io/badge/Data_Structures-F59E0B?style=flat-square" alt="Data Structures"/>
+  <img src="https://img.shields.io/badge/Algorithms-EF4444?style=flat-square" alt="Algorithms"/>
+  <img src="https://img.shields.io/badge/State_Machines-6366F1?style=flat-square" alt="State Machines"/>
+  <img src="https://img.shields.io/badge/System_Design-0EA5E9?style=flat-square" alt="System Design"/>
+  <img src="https://img.shields.io/badge/SDLC-64748B?style=flat-square" alt="SDLC"/>
+  <img src="https://img.shields.io/badge/Product_Lifecycle-475569?style=flat-square" alt="Product Lifecycle"/>
+  <img src="https://img.shields.io/badge/Allocation_Algorithms-8B5CF6?style=flat-square" alt="Allocation Algorithms"/>
+  <img src="https://img.shields.io/badge/ASAM_/_ECU_Diagnostics-1F2937?style=flat-square" alt="ASAM"/>
 </p>
 
 ---
